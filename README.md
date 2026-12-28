@@ -1,6 +1,6 @@
 # ProspecTOOLS: instaladores
 
-Aqui ficam só os arquivos para instalar o ProspecTOOLS no Windows e no Mac.
+Aqui ficam só os arquivos para instalar o ProspecTOOLS no Windows, no Mac e no Linux.
 
 - Baixe pelo site: https://app.prospectools.workers.dev
 - O programa abre depois que a sua conta é liberada.
